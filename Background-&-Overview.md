@@ -1,0 +1,1 @@
+Spring Cleaning modernizes the process of book drives. It connects people who have unused books to organizations that can distribute them to communities that need them.
